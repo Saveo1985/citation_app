@@ -1,8 +1,16 @@
+@import "tailwindcss";
+
 @import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Federo&display=swap');
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@theme {
+  --color-brand-primary: #B7EF02;
+  --color-brand-dark: #101010;
+  --color-brand-light: #F0F0F3;
+  --color-brand-text: #FFFFFF;
+
+  --font-heading: 'Federo', sans-serif;
+  --font-body: 'Barlow', sans-serif;
+}
 
 @layer base {
 
@@ -12,13 +20,13 @@
   h4,
   h5,
   h6 {
-    font-family: 'Federo', sans-serif;
+    font-family: var(--font-heading);
   }
 
   body {
-    font-family: 'Barlow', sans-serif;
-    background-color: #F0F0F3;
-    color: #101010;
+    font-family: var(--font-body);
+    background-color: var(--color-brand-light);
+    color: var(--color-brand-dark);
   }
 }
 
